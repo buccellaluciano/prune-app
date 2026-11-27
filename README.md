@@ -101,7 +101,7 @@ Abrí un [issue](../../issues) contando qué pasó, qué versión de P-Rune ten�
 
 ## Otras apps
 
-- [P-Rune Core](https://github.com/buccellaluciano/prune-core): P-Rune desde la consola, en un solo exe.
+- [P-Rune Core](https://github.com/buccellaluciano/prune-core-app): P-Rune desde la consola, en un solo exe.
 - [WMO](https://wmo.lbuccella.com): una isla dinámica para Windows 11.
 
 ---
