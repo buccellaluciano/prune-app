@@ -13,7 +13,7 @@
   <b>Página y descarga:</b> <a href="https://prune.lbuccella.com">prune.lbuccella.com</a>
 </p>
 
-![Tweaks](docs/screenshots/tweaks.png)
+![Inicio](docs/screenshots/inicio.png)
 
 > [!WARNING]
 > P-Rune modifica el registro de Windows, quita apps preinstaladas e instala programas, y corre como
@@ -71,14 +71,21 @@ Si la huella no coincide, no lo instales.
 - **Programas**: instala y actualiza ~40 programas confiables con winget, con una revisión previa que
   muestra el **SHA-256 del instalador** para verificarlo en VirusTotal.
 - **Disco**: encuentra las carpetas que más ocupan y **limpia lo descartable** con vista previa.
+- **Dispositivos** (experimental, dentro de Disco): cada disco físico con su modelo, temperatura, horas de
+  uso, estado de salud, vida útil restante en los SSD y el detalle SMART o NVMe. Solo lee: nunca le escribe
+  nada a un disco.
 - **Temas**: Moderno (oscuro) y Aero 7, con transparencia real opcional.
 - **Idiomas**: español, English, Português (Brasil), Français, Deutsch, Italiano, 简体中文, 日本語 y Русский.
 - **Actualizaciones**: P-Rune avisa cuando hay una versión nueva y se actualiza sola, verificando la
   firma del instalador y confirmando con Windows que sos vos antes de instalar.
 
-| Plan de cambios | Revisión antes de instalar |
+| Tweaks | Plan de cambios |
 |---|---|
-| ![Plan](docs/screenshots/plan.png) | ![Instalación](docs/screenshots/instalacion.png) |
+| ![Tweaks](docs/screenshots/tweaks.png) | ![Plan](docs/screenshots/plan.png) |
+
+| Dispositivos | Revisión antes de instalar |
+|---|---|
+| ![Dispositivos](docs/screenshots/dispositivos.png) | ![Instalación](docs/screenshots/instalacion.png) |
 
 | Disco | Tema Aero 7 |
 |---|---|
