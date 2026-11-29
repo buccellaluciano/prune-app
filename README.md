@@ -74,7 +74,12 @@ Si la huella no coincide, no lo instales.
 - **Dispositivos** (experimental, dentro de Disco): cada disco físico con su modelo, temperatura, horas de
   uso, estado de salud, vida útil restante en los SSD y el detalle SMART o NVMe. Solo lee: nunca le escribe
   nada a un disco.
+- **Reparación**: revisa si Windows tiene archivos del sistema dañados y, si hace falta, los repara con
+  las herramientas del propio Windows (SFC y DISM). Analizar no modifica nada; reparar pide confirmación,
+  crea antes un punto de restauración y nunca reinicia la PC.
 - **Temas**: Moderno (oscuro) y Aero 7, con transparencia real opcional.
+- **Tamaño de la interfaz**: automático según la pantalla, o 100 %, 110 %, 125 % y 150 % desde
+  Preferencias.
 - **Idiomas**: español, English, Português (Brasil), Français, Deutsch, Italiano, 简体中文, 日本語 y Русский.
 - **Actualizaciones**: P-Rune avisa cuando hay una versión nueva y se actualiza sola, verificando la
   firma del instalador y confirmando con Windows que sos vos antes de instalar.
@@ -86,6 +91,10 @@ Si la huella no coincide, no lo instales.
 | Dispositivos | Revisión antes de instalar |
 |---|---|
 | ![Dispositivos](docs/screenshots/dispositivos.png) | ![Instalación](docs/screenshots/instalacion.png) |
+
+| Reparación | WMO |
+|---|---|
+| ![Reparación](docs/screenshots/reparacion.png) | ![WMO](docs/screenshots/wmo.png) |
 
 | Disco | Tema Aero 7 |
 |---|---|
